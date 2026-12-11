@@ -13,7 +13,8 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@500;600;700;800&display=swap" rel="stylesheet">
 
-    <link rel="stylesheet" href="./style.css?v=4">
+    <link rel="stylesheet" href="./style.css?v=5">
+    <script>document.documentElement.classList.add('js');</script>
 </head>
 
 <body>
@@ -48,17 +49,17 @@
         <section class="hero">
             <div class="container hero__frame">
                 <div class="hero__text">
-                    <p class="eyebrow">Depuis 2016 · +17 ans d'expertise · +100 projets réalisés au Mali</p>
-                    <h1>Ingénierie du développement rural et des compétences au Mali.</h1>
-                    <p class="hero__lead">Bureau d'études indépendant accompagnant les collectivités, bailleurs et
+                    <p class="eyebrow" data-reveal>Depuis 2016 · +17 ans d'expertise · +100 projets réalisés au Mali</p>
+                    <h1 data-reveal>Ingénierie du développement rural et des compétences au Mali.</h1>
+                    <p class="hero__lead" data-reveal>Bureau d'études indépendant accompagnant les collectivités, bailleurs et
                         acteurs du développement vers des infrastructures durables et résilientes.</p>
-                    <div class="hero__actions">
+                    <div class="hero__actions" data-reveal>
                         <a class="btn btn--lg" href="#contact">Prendre rendez-vous</a>
                         <a class="link-arrow" href="#expertises">Voir nos réalisations <span aria-hidden="true">→</span></a>
                     </div>
                 </div>
 
-                <figure class="hero__media">
+                <figure class="hero__media" data-reveal="img">
                     <img src="./assets/img/hero-forage-1120.jpg"
                         srcset="./assets/img/hero-forage-640.jpg 640w, ./assets/img/hero-forage-1120.jpg 1120w"
                         sizes="(min-width: 1024px) 560px, 100vw" width="1120" height="1087"
@@ -72,18 +73,18 @@
             <div class="about__wrap">
                 <div class="about__head">
                     <p class="label">01 / Qui sommes-nous</p>
-                    <p class="about__tagline">Un engagement historique pour le développement rural au Mali.</p>
+                    <p class="about__tagline" data-reveal>Un engagement historique pour le développement rural au Mali.</p>
                 </div>
 
                 <div class="about__body">
                     <div class="about__text">
-                        <p class="about__lead">Créé en 2016 à Bamako par deux experts cumulant plus de 17 ans
+                        <p class="about__lead" data-reveal>Créé en 2016 à Bamako par deux experts cumulant plus de 17 ans
                             d'expérience, MS2D Conseil SARL intervient sur la formulation, la maîtrise d'œuvre et
                             l'évaluation de projets structurants au Mali.</p>
-                        <p class="about__sub">Nous transformons les défis des territoires ruraux en opportunités
+                        <p class="about__sub" data-reveal>Nous transformons les défis des territoires ruraux en opportunités
                             durables en accompagnant les collectivités locales, les services techniques de l'État et les
                             partenaires au développement dans la réalisation d'infrastructures résilientes.</p>
-                        <figure class="about__media">
+                        <figure class="about__media" data-reveal="img">
                             <img src="./assets/img/equipe-terrain-1150.jpg"
                                 srcset="./assets/img/equipe-terrain-700.jpg 700w, ./assets/img/equipe-terrain-1150.jpg 1150w"
                                 sizes="(min-width: 1024px) 560px, 100vw" width="1150" height="599" loading="lazy"
@@ -92,16 +93,16 @@
                     </div>
 
                     <dl class="stats">
-                        <div class="stat">
-                            <dt>2016</dt>
+                        <div class="stat" data-reveal>
+                            <dt data-count="2016" data-from="1990">2016</dt>
                             <dd>Année de création · Bureau d'études fondé à Bamako, Mali</dd>
                         </div>
-                        <div class="stat">
-                            <dt>17+</dt>
+                        <div class="stat" data-reveal>
+                            <dt data-count="17" data-suffix="+">17+</dt>
                             <dd>Ans d'expertise cumulée dans le développement et le renforcement de capacités</dd>
                         </div>
-                        <div class="stat">
-                            <dt>100+</dt>
+                        <div class="stat" data-reveal>
+                            <dt data-count="100" data-suffix="+">100+</dt>
                             <dd>Projets d'envergure réalisés à travers les régions du Mali</dd>
                         </div>
                     </dl>
@@ -109,10 +110,22 @@
             </div>
         </section>
 
+        <!-- Bande photo -->
+        <figure class="band" data-reveal="img">
+            <img src="./assets/img/chantier-route-1400.jpg"
+                srcset="./assets/img/chantier-route-800.jpg 800w, ./assets/img/chantier-route-1400.jpg 1400w, ./assets/img/chantier-route-2400.jpg 2400w"
+                sizes="100vw" width="2400" height="1350" loading="lazy"
+                alt="Ingénieurs MS2D et représentants locaux inspectant un ouvrage de franchissement sur une piste rurale">
+            <figcaption class="band__caption">
+                <span>Sur le terrain</span>
+                <span>Aux côtés des communautés, du diagnostic à la réception des ouvrages.</span>
+            </figcaption>
+        </figure>
+
         <!-- 02 / Expertises -->
         <section class="section section--alt" id="expertises">
             <div class="container">
-                <div class="section__head">
+                <div class="section__head" data-reveal>
                     <p class="label label--strong">02 / Expertises</p>
                     <h2>Nos domaines d'intervention</h2>
                     <p class="section__intro">Une expertise multidisciplinaire au service du développement durable et
@@ -121,7 +134,7 @@
             </div>
 
             <div class="domains-wrap">
-                <ol class="domains">
+                <ol class="domains" data-reveal="stagger">
                     <li>
                         <span class="domains__num">01</span>
                         <h3>Développement Rural</h3>
@@ -162,11 +175,44 @@
             </div>
         </section>
 
-        <!-- 03 / Contact -->
+        <!-- 03 / Notre démarche -->
+        <section class="method" id="demarche">
+            <div class="container">
+                <div class="method__head" data-reveal>
+                    <p class="label label--strong">03 / Notre démarche</p>
+                    <h2>Une méthode claire, de l'idée à l'ouvrage.</h2>
+                </div>
+                <ol class="method__steps" data-reveal="stagger">
+                    <li>
+                        <span class="method__num">01</span>
+                        <h3>Diagnostic</h3>
+                        <p>Analyse du territoire, des besoins et des acteurs, menée avec les communautés et les services
+                            techniques.</p>
+                    </li>
+                    <li>
+                        <span class="method__num">02</span>
+                        <h3>Conception</h3>
+                        <p>Formulation du projet, études techniques, plans et estimation des coûts.</p>
+                    </li>
+                    <li>
+                        <span class="method__num">03</span>
+                        <h3>Mise en œuvre</h3>
+                        <p>Maîtrise d'œuvre, supervision des chantiers et renforcement des capacités locales.</p>
+                    </li>
+                    <li>
+                        <span class="method__num">04</span>
+                        <h3>Suivi &amp; évaluation</h3>
+                        <p>Mesure des résultats, ajustements et transfert de la gestion aux bénéficiaires.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- 04 / Contact -->
         <section class="section section--alt contact" id="contact">
             <div class="container container--narrow">
-                <p class="label">03 / Contact</p>
-                <h2 class="contact__title">Prêt à collaborer sur un projet de développement ?</h2>
+                <p class="label">04 / Contact</p>
+                <h2 class="contact__title" data-reveal>Prêt à collaborer sur un projet de développement ?</h2>
 
                 <div class="contact__grid">
                     <div class="contact__info">
@@ -234,7 +280,7 @@
         </section>
     </main>
 
-    <script src="./main.js"></script>
+    <script src="./main.js?v=2"></script>
 </body>
 
 </html>
