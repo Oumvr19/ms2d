@@ -181,11 +181,19 @@ textarea:focus-visible {
 /* ---------- Header ---------- */
 
 .header {
-    position: sticky;
+    position: fixed;
     top: 0;
+    left: 0;
+    right: 0;
     z-index: 10;
     background: var(--bg);
     border-bottom: 1px solid var(--rule);
+    transition: background-color .3s ease, border-color .3s ease;
+}
+
+/* sans JS, la page garde la place de la barre */
+html:not(.js) body {
+    padding-top: var(--header-h);
 }
 
 .header__inner {
@@ -290,8 +298,8 @@ textarea:focus-visible {
     display: flex;
     align-items: flex-end;
     min-height: 36rem;
-    height: calc(100svh - var(--header-h) - 1.5rem);
-    max-height: 58rem;
+    height: calc(100svh - 1.5rem);
+    max-height: 60rem;
     border-radius: var(--radius);
     overflow: hidden;
     background: #2A2A2A;
@@ -316,7 +324,49 @@ textarea:focus-visible {
     content: "";
     position: absolute;
     inset: 0;
-    background: linear-gradient(to top, rgba(0, 0, 0, 0.78) 0%, rgba(0, 0, 0, 0.45) 40%, rgba(0, 0, 0, 0.08) 75%);
+    background:
+        linear-gradient(to bottom, rgba(0, 0, 0, 0.5) 0%, rgba(0, 0, 0, 0) 22%),
+        linear-gradient(to top, rgba(0, 0, 0, 0.78) 0%, rgba(0, 0, 0, 0.45) 40%, rgba(0, 0, 0, 0.08) 75%);
+}
+
+/* Barre transparente au-dessus du hero */
+.js .header.is-over-hero {
+    background: transparent;
+    border-bottom-color: transparent;
+}
+
+.js .header.is-over-hero .header__inner {
+    margin-top: 0.75rem;
+}
+
+.js .header.is-over-hero .brand__name,
+.js .header.is-over-hero .nav__links a {
+    color: #FFFFFF;
+}
+
+.js .header.is-over-hero .brand__tag {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.js .header.is-over-hero .nav__links a::after {
+    background: #FFFFFF;
+}
+
+.js .header.is-over-hero .nav > .btn {
+    background: #FFFFFF;
+    border-color: #FFFFFF;
+    color: var(--ink);
+}
+
+.js .header.is-over-hero .nav > .btn:hover {
+    background: transparent;
+    color: #FFFFFF;
+}
+
+.js .header.is-over-hero .menu-toggle {
+    background: transparent;
+    border-color: rgba(255, 255, 255, 0.6);
+    color: #FFFFFF;
 }
 
 .hero__content {
@@ -894,6 +944,9 @@ textarea:focus-visible {
 
     .nav.is-open { display: flex; }
 
+    .js .header.is-over-hero .nav .nav__links a { color: var(--ink); }
+    .js .header.is-over-hero .nav > .btn { background: var(--ink); border-color: var(--ink); color: #FFFFFF; }
+
     .nav__links { flex-direction: column; gap: 0; }
 
     .nav__links a {
@@ -925,7 +978,8 @@ textarea:focus-visible {
     .brand__name { font-size: 1.125rem; }
 
     .hero { padding: 0.5rem; }
-    .hero__frame { min-height: 34rem; height: calc(100svh - var(--header-h) - 1rem); }
+    .hero__frame { min-height: 34rem; height: calc(100svh - 1rem); }
+    .js .header.is-over-hero .header__inner { margin-top: 0.5rem; }
     .hero__media img { object-position: 30% center; }
     .hero__content { padding-bottom: 2.5rem; }
     .hero__lead { font-size: 1rem; }

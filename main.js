@@ -16,6 +16,20 @@ nav.querySelectorAll('a').forEach((link) => {
     });
 });
 
+// Barre transparente tant qu'on est sur le hero
+const header = document.querySelector('.header');
+const hero = document.querySelector('.hero');
+function updateHeader() {
+    const menuOpen = nav.classList.contains('is-open');
+    const overHero = hero && window.scrollY < hero.offsetHeight - header.offsetHeight;
+    header.classList.toggle('is-over-hero', Boolean(overHero) && !menuOpen);
+}
+updateHeader();
+window.addEventListener('scroll', updateHeader, { passive: true });
+window.addEventListener('resize', updateHeader);
+toggle.addEventListener('click', updateHeader);
+nav.querySelectorAll('a').forEach((link) => link.addEventListener('click', updateHeader));
+
 // Apparitions au défilement et compteurs
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
