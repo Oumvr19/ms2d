@@ -344,7 +344,8 @@ textarea:focus-visible {
 /* ---------- 01 / Qui sommes-nous (pleine largeur) ---------- */
 
 .about {
-    border-top: 1px solid var(--rule);
+    background: var(--bg-alt);
+    border-top: 1px solid var(--ink);
 }
 
 .about__head {
