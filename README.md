@@ -2,7 +2,7 @@
 
 Site web vitrine pour **MS2D Conseil**, un bureau d'études malien spécialisé dans le développement rural et le renforcement de compétences.
 
-![Aperçu](assets/img/hero-hydraulique-1000.jpg)
+![Aperçu](assets/img/hero-forage-640.jpg)
 
 ## 🚀 Technologies
 

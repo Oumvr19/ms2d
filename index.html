@@ -6,30 +6,35 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>MS2D Conseil SARL — Ingénierie du développement rural au Mali</title>
     <meta name="description"
-        content="Bureau d'études indépendant basé à Bamako : développement rural, ingénierie des infrastructures et renforcement de capacités au Mali." />
+        content="Bureau d'études indépendant basé à Bamako : développement rural, ingénierie des infrastructures et renforcement de compétences au Mali." />
     <link rel="icon" type="image/png" href="./assets/logo.png" />
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="./style.css">
 </head>
 
 <body>
 
-    <!-- A. Header -->
+    <!-- Header -->
     <header class="header">
         <div class="container header__inner">
-            <a class="brand" href="#top" aria-label="MS2D Conseil">
-                <img src="./assets/logo.png" alt="" width="32" height="32">
-                <span>MS2D Conseil</span>
+            <a class="brand" href="#top" aria-label="MS2D Conseil, retour en haut">
+                <img src="./assets/logo.png" alt="" width="40" height="40">
+                <span class="brand__text">
+                    <span class="brand__name">MS2D Conseil</span>
+                    <span class="brand__tag">Développement Rural &amp; Compétences</span>
+                </span>
             </a>
 
             <nav class="nav" id="nav" aria-label="Navigation principale">
-                <a href="#a-propos">À propos</a>
-                <a href="#expertises">Expertises</a>
-                <a href="#contact">Contact</a>
+                <div class="nav__links">
+                    <a href="#a-propos">À propos</a>
+                    <a href="#expertises">Expertises</a>
+                    <a href="#contact">Contact</a>
+                </div>
                 <a class="btn" href="#contact">Soumettre un projet</a>
             </nav>
 
@@ -39,169 +44,195 @@
 
     <main id="top">
 
-        <!-- B. Hero -->
+        <!-- Hero -->
         <section class="hero">
-            <div class="container grid">
-                <h1 class="hero__title">Ingénierie du développement rural et des compétences au Mali.</h1>
-
-                <div class="hero__aside">
-                    <p class="hero__proof">Depuis 2016 · +17 ans d'expertise · +100 projets réalisés</p>
+            <div class="container hero__frame">
+                <div class="hero__text">
+                    <p class="eyebrow">Depuis 2016 · +17 ans d'expertise · +100 projets réalisés au Mali</p>
+                    <h1>Ingénierie du développement rural et des compétences au Mali.</h1>
                     <p class="hero__lead">Bureau d'études indépendant accompagnant les collectivités, bailleurs et
-                        acteurs du développement vers des infrastructures durables.</p>
-                    <a class="btn btn--lg" href="#contact">Prendre rendez-vous</a>
+                        acteurs du développement vers des infrastructures durables et résilientes.</p>
+                    <div class="hero__actions">
+                        <a class="btn btn--lg" href="#contact">Prendre rendez-vous</a>
+                        <a class="link-arrow" href="#expertises">Voir nos réalisations <span aria-hidden="true">→</span></a>
+                    </div>
                 </div>
 
                 <figure class="hero__media">
-                    <img src="./assets/img/hero-hydraulique-2000.jpg"
-                        srcset="./assets/img/hero-hydraulique-1000.jpg 1000w, ./assets/img/hero-hydraulique-2000.jpg 2000w"
-                        sizes="(min-width: 1280px) 1216px, 100vw" width="2000" height="1125"
-                        alt="Château d'eau solaire et borne-fontaine dans un village du Mali, avec deux ingénieurs MS2D et des habitants">
+                    <img src="./assets/img/hero-forage-1120.jpg"
+                        srcset="./assets/img/hero-forage-640.jpg 640w, ./assets/img/hero-forage-1120.jpg 1120w"
+                        sizes="(min-width: 1024px) 560px, 100vw" width="1120" height="1087"
+                        alt="Château d'eau solaire et pompe à motricité humaine dans un village, avec trois techniciens MS2D et des habitants">
                 </figure>
             </div>
         </section>
 
-        <!-- C. Qui sommes-nous -->
-        <section class="section section--alt" id="a-propos">
-            <div class="container grid">
-                <div class="about__text">
-                    <p class="label">Qui sommes-nous</p>
-                    <p class="about__lead">Créé en 2016 à Bamako par deux experts cumulant plus de 17 ans
-                        d'expérience, MS2D Conseil SARL intervient sur la formulation, la maîtrise d'œuvre et
-                        l'évaluation de projets structurants au Mali.</p>
+        <!-- 01 / Qui sommes-nous -->
+        <section class="about" id="a-propos">
+            <div class="container">
+                <div class="about__head">
+                    <p class="label">01 / Qui sommes-nous</p>
+                    <p class="about__tagline">Un engagement historique pour le développement rural au Mali.</p>
                 </div>
 
-                <dl class="stats">
-                    <div class="stat">
-                        <dt>2016</dt>
-                        <dd>Année de création</dd>
+                <div class="about__body">
+                    <div class="about__text">
+                        <p class="about__lead">Créé en 2016 à Bamako par deux experts cumulant plus de 17 ans
+                            d'expérience, MS2D Conseil SARL intervient sur la formulation, la maîtrise d'œuvre et
+                            l'évaluation de projets structurants au Mali.</p>
+                        <p class="about__sub">Nous transformons les défis des territoires ruraux en opportunités
+                            durables en accompagnant les collectivités locales, les services techniques de l'État et les
+                            partenaires au développement dans la réalisation d'infrastructures résilientes.</p>
+                        <figure class="about__media">
+                            <img src="./assets/img/equipe-terrain-1150.jpg"
+                                srcset="./assets/img/equipe-terrain-700.jpg 700w, ./assets/img/equipe-terrain-1150.jpg 1150w"
+                                sizes="(min-width: 1024px) 560px, 100vw" width="1150" height="599" loading="lazy"
+                                alt="Ingénieurs MS2D et responsables locaux étudiant un plan d'aménagement sur le terrain">
+                        </figure>
                     </div>
-                    <div class="stat">
-                        <dt>17+</dt>
-                        <dd>Ans d'expérience des fondateurs</dd>
-                    </div>
-                    <div class="stat">
-                        <dt>100+</dt>
-                        <dd>Projets réalisés</dd>
-                    </div>
-                </dl>
+
+                    <dl class="stats">
+                        <div class="stat">
+                            <dt>2016</dt>
+                            <dd>Année de création · Bureau d'études fondé à Bamako, Mali</dd>
+                        </div>
+                        <div class="stat">
+                            <dt>17+</dt>
+                            <dd>Ans d'expertise cumulée dans le développement et le renforcement de capacités</dd>
+                        </div>
+                        <div class="stat">
+                            <dt>100+</dt>
+                            <dd>Projets d'envergure réalisés à travers les régions du Mali</dd>
+                        </div>
+                    </dl>
+                </div>
             </div>
         </section>
 
-        <!-- D. Domaines d'intervention -->
-        <section class="section" id="expertises">
-            <div class="container grid">
+        <!-- 02 / Expertises -->
+        <section class="section section--alt" id="expertises">
+            <div class="container">
                 <div class="section__head">
-                    <p class="label">Expertises</p>
+                    <p class="label label--strong">02 / Expertises</p>
                     <h2>Nos domaines d'intervention</h2>
+                    <p class="section__intro">Une expertise multidisciplinaire au service du développement durable et
+                        de l'autonomie des communautés au Mali.</p>
                 </div>
+            </div>
 
-                <div class="gallery">
-                    <figure>
-                        <img src="./assets/img/developpement-rural-700.jpg"
-                            srcset="./assets/img/developpement-rural-700.jpg 700w, ./assets/img/developpement-rural-1200.jpg 1200w"
-                            sizes="(min-width: 1024px) 300px, 50vw" width="1200" height="675" loading="lazy"
-                            alt="Canal d'irrigation et pompage solaire sur un périmètre maraîcher">
-                        <figcaption>01 / Développement Rural</figcaption>
-                    </figure>
-                    <figure>
-                        <img src="./assets/img/competences-700.jpg"
-                            srcset="./assets/img/competences-700.jpg 700w, ./assets/img/competences-1200.jpg 1200w"
-                            sizes="(min-width: 1024px) 300px, 50vw" width="1200" height="675" loading="lazy"
-                            alt="Formation pratique en hydraulique dans un atelier, autour d'une motopompe">
-                        <figcaption>02 / Développement de Compétences</figcaption>
-                    </figure>
-                    <figure>
-                        <img src="./assets/img/appui-collectivites-700.jpg"
-                            srcset="./assets/img/appui-collectivites-700.jpg 700w, ./assets/img/appui-collectivites-1200.jpg 1200w"
-                            sizes="(min-width: 1024px) 300px, 50vw" width="1200" height="675" loading="lazy"
-                            alt="Séance de travail sur plans avec des élus et responsables communaux">
-                        <figcaption>03 / Appui aux Collectivités</figcaption>
-                    </figure>
-                    <figure>
-                        <img src="./assets/img/infrastructures-700.jpg"
-                            srcset="./assets/img/infrastructures-700.jpg 700w, ./assets/img/infrastructures-1200.jpg 1200w"
-                            sizes="(min-width: 1024px) 300px, 50vw" width="1200" height="675" loading="lazy"
-                            alt="Visite de chantier d'une piste rurale et de son ouvrage de franchissement">
-                        <figcaption>06 / Infrastructures</figcaption>
-                    </figure>
-                </div>
-
-                <ol class="index">
+            <div class="container container--table">
+                <ol class="domains">
                     <li>
-                        <span class="index__num">01</span>
+                        <span class="domains__num">01</span>
                         <h3>Développement Rural</h3>
-                        <p>Hydraulique, assainissement, agriculture, désenclavement, formulation de projets et
+                        <p>Hydraulique, assainissement, agriculture et désenclavement. Formulation de projets et
                             diagnostic institutionnel.</p>
                     </li>
                     <li>
-                        <span class="index__num">02</span>
+                        <span class="domains__num">02</span>
                         <h3>Développement de Compétences</h3>
                         <p>Formation technique continue (BTP, hydraulique), ingénierie de la formation et insertion
                             professionnelle.</p>
                     </li>
                     <li>
-                        <span class="index__num">03</span>
+                        <span class="domains__num">03</span>
                         <h3>Appui aux Collectivités</h3>
                         <p>Accompagnement des communes dans la maîtrise d'ouvrage, élaboration de PDSEC et gestion des
                             infrastructures.</p>
                     </li>
                     <li>
-                        <span class="index__num">04</span>
+                        <span class="domains__num">04</span>
                         <h3>Suivi &amp; Évaluation</h3>
-                        <p>Dispositifs de suivi-évaluation, audit technique et assurance qualité des projets.</p>
+                        <p>Dispositifs de suivi-évaluation, audit technique indépendant et assurance qualité des
+                            projets.</p>
                     </li>
                     <li>
-                        <span class="index__num">05</span>
+                        <span class="domains__num">05</span>
                         <h3>Intermédiation Sociale</h3>
-                        <p>Accompagnement des bénéficiaires et mise en place de cadres de concertation locaux.</p>
+                        <p>Accompagnement des bénéficiaires, mobilisation communautaire et cadres de concertation
+                            locaux.</p>
                     </li>
                     <li>
-                        <span class="index__num">06</span>
+                        <span class="domains__num">06</span>
                         <h3>Infrastructures</h3>
-                        <p>Maîtrise d'œuvre des projets d'infrastructures de base et professionnalisation de la
-                            gestion.</p>
+                        <p>Maîtrise d'œuvre de base, supervision des chantiers et professionnalisation de la gestion
+                            d'ouvrages.</p>
                     </li>
                 </ol>
             </div>
         </section>
 
-        <!-- E. Contact -->
-        <section class="section section--alt" id="contact">
-            <div class="container grid">
-                <div class="contact__info">
-                    <p class="label">Contact</p>
-                    <h2>Soumettre un projet</h2>
-                    <ul class="coords">
-                        <li><span>Adresse</span>Bamako, Mali</li>
-                        <li><span>Téléphone</span><a href="tel:+22379334515">+223 79 33 45 15</a></li>
-                        <li><span>Email</span><a href="mailto:sanadiallo2000@yahoo.fr">sanadiallo2000@yahoo.fr</a></li>
-                    </ul>
-                </div>
+        <!-- 03 / Contact -->
+        <section class="section section--alt contact" id="contact">
+            <div class="container">
+                <p class="label">03 / Contact</p>
+                <h2 class="contact__title">Prêt à collaborer sur un projet de développement ?</h2>
 
-                <form class="form" action="https://formspree.io/f/xanyqgod" method="POST">
-                    <label>
-                        <span>Nom complet</span>
-                        <input type="text" name="name" autocomplete="name" required>
-                    </label>
-                    <label>
-                        <span>Email</span>
-                        <input type="email" name="email" autocomplete="email" required>
-                    </label>
-                    <label>
-                        <span>Message</span>
-                        <textarea name="message" rows="5" required></textarea>
-                    </label>
-                    <button class="btn btn--lg" type="submit">Envoyer la demande</button>
-                </form>
+                <div class="contact__grid">
+                    <div class="contact__info">
+                        <h3>MS2D CONSEIL SARL</h3>
+                        <p class="contact__sub">Bureau d'études — Bamako, Mali</p>
+
+                        <dl class="coords">
+                            <div>
+                                <dt>Adresse</dt>
+                                <dd>Bamako, Mali (Badalabougou)</dd>
+                            </div>
+                            <div>
+                                <dt>Téléphone</dt>
+                                <dd><a href="tel:+22379334515">+223 79 33 45 15</a></dd>
+                            </div>
+                            <div>
+                                <dt>Email</dt>
+                                <dd><a href="mailto:sanadiallo2000@yahoo.fr">sanadiallo2000@yahoo.fr</a></dd>
+                            </div>
+                            <div>
+                                <dt>Disponibilité</dt>
+                                <dd>Lundi – Vendredi : 08h00 – 17h00</dd>
+                            </div>
+                        </dl>
+
+                        <a class="link-arrow contact__map"
+                            href="https://www.google.com/maps/search/?api=1&amp;query=Badalabougou%2C%20Bamako%2C%20Mali"
+                            target="_blank" rel="noopener">Plan d'accès au bureau <span aria-hidden="true">→</span></a>
+                    </div>
+
+                    <form class="form" action="https://formspree.io/f/xanyqgod" method="POST">
+                        <h3>Formulaire de contact</h3>
+                        <label class="field">
+                            <span class="sr-only">Nom complet</span>
+                            <input type="text" name="name" placeholder="Nom complet" autocomplete="name" required>
+                        </label>
+                        <label class="field">
+                            <span class="sr-only">Adresse email</span>
+                            <input type="email" name="email" placeholder="Adresse email" autocomplete="email" required>
+                        </label>
+                        <label class="field">
+                            <span class="sr-only">Organisation / Collectivité</span>
+                            <input type="text" name="organisation" placeholder="Organisation / Collectivité"
+                                autocomplete="organization">
+                        </label>
+                        <label class="field">
+                            <span class="sr-only">Sujet du projet</span>
+                            <input type="text" name="sujet" placeholder="Sujet du projet">
+                        </label>
+                        <label class="field">
+                            <span class="sr-only">Message</span>
+                            <textarea name="message" rows="5" placeholder="Message" required></textarea>
+                        </label>
+                        <button class="btn btn--lg" type="submit">Envoyer la demande</button>
+                    </form>
+                </div>
             </div>
+
+            <footer class="footer">
+                <div class="container footer__inner">
+                    <p>MS2D CONSEIL SARL — Développement Rural &amp; Renforcement de Compétences au Mali.</p>
+                    <p class="footer__copy">© 2026 MS2D Conseil SARL. Tous droits réservés.</p>
+                </div>
+            </footer>
         </section>
     </main>
-
-    <footer class="footer">
-        <div class="container">
-            <p>© 2026 MS2D Conseil SARL — Bamako, Mali.</p>
-        </div>
-    </footer>
 
     <script src="./main.js"></script>
 </body>
