@@ -13,7 +13,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@500;600;700;800&display=swap" rel="stylesheet">
 
-    <link rel="stylesheet" href="./style.css?v=14">
+    <link rel="stylesheet" href="./style.css?v=15">
     <script>document.documentElement.classList.add('js');</script>
 </head>
 
@@ -118,10 +118,12 @@
         <!-- 02 / Expertises -->
         <section class="section section--alt" id="expertises">
             <div class="container">
-                <div class="section__head" data-reveal>
-                    <p class="label label--strong">02 / Expertises</p>
-                    <h2>Nos domaines d'intervention</h2>
-                    <p class="section__intro">Une expertise multidisciplinaire au service du développement durable et
+                <div class="split-head" data-reveal>
+                    <div>
+                        <p class="label label--strong">02 / Expertises</p>
+                        <h2>Nos domaines d'intervention</h2>
+                    </div>
+                    <p class="split-head__intro">Une expertise multidisciplinaire au service du développement durable et
                         de l'autonomie des communautés au Mali.</p>
                 </div>
             </div>
@@ -171,9 +173,13 @@
         <!-- 03 / Notre démarche -->
         <section class="method" id="demarche">
             <div class="container">
-                <div class="method__head" data-reveal>
-                    <p class="label label--strong">03 / Notre démarche</p>
-                    <h2>Une méthode claire, de l'idée à l'ouvrage.</h2>
+                <div class="split-head" data-reveal>
+                    <div>
+                        <p class="label label--strong">03 / Notre démarche</p>
+                        <h2>Une méthode claire, de l'idée à l'ouvrage.</h2>
+                    </div>
+                    <p class="split-head__intro">Quatre étapes, menées avec les communautés et les services techniques à
+                        chaque phase du projet.</p>
                 </div>
                 <ol class="method__steps" data-reveal="stagger">
                     <li>
@@ -203,75 +209,79 @@
 
         <!-- 04 / Contact -->
         <section class="section section--alt contact" id="contact">
-            <div class="container container--narrow">
-                <p class="label">04 / Contact</p>
-                <h2 class="contact__title" data-reveal>Prêt à collaborer sur un projet de développement ?</h2>
+            <div class="container contact__inner">
+                <div class="contact__info">
+                    <p class="label label--strong">04 / Contact</p>
+                    <h2 class="contact__title" data-reveal>Prêt à collaborer sur un projet de développement ?</h2>
 
-                <div class="contact__grid">
-                    <div class="contact__info">
-                        <h3>MS2D CONSEIL SARL</h3>
-                        <p class="contact__sub">Bureau d'études — Bamako, Mali</p>
+                    <dl class="coords">
+                        <div>
+                            <dt>Téléphone</dt>
+                            <dd><a href="tel:+22379334515">+223 79 33 45 15</a></dd>
+                        </div>
+                        <div>
+                            <dt>Email</dt>
+                            <dd><a href="mailto:sanadiallo2000@yahoo.fr">sanadiallo2000@yahoo.fr</a></dd>
+                        </div>
+                        <div>
+                            <dt>Adresse</dt>
+                            <dd>Badalabougou, Bamako, Mali</dd>
+                        </div>
+                        <div>
+                            <dt>Horaires</dt>
+                            <dd>Lundi au vendredi, 8 h à 17 h</dd>
+                        </div>
+                    </dl>
 
-                        <dl class="coords">
-                            <div>
-                                <dt>Adresse</dt>
-                                <dd>Bamako, Mali (Badalabougou)</dd>
-                            </div>
-                            <div>
-                                <dt>Téléphone</dt>
-                                <dd><a href="tel:+22379334515">+223 79 33 45 15</a></dd>
-                            </div>
-                            <div>
-                                <dt>Email</dt>
-                                <dd><a href="mailto:sanadiallo2000@yahoo.fr">sanadiallo2000@yahoo.fr</a></dd>
-                            </div>
-                            <div>
-                                <dt>Disponibilité</dt>
-                                <dd>Lundi – Vendredi : 08h00 – 17h00</dd>
-                            </div>
-                        </dl>
-
-                        <a class="link-arrow contact__map"
-                            href="https://www.google.com/maps/search/?api=1&amp;query=Badalabougou%2C%20Bamako%2C%20Mali"
-                            target="_blank" rel="noopener">Plan d'accès au bureau <span aria-hidden="true">→</span></a>
-                    </div>
-
-                    <form class="form" action="https://formspree.io/f/xanyqgod" method="POST">
-                        <h3>Formulaire de contact</h3>
-                        <label class="field">
-                            <span class="sr-only">Nom complet</span>
-                            <input type="text" name="name" placeholder="Nom complet" autocomplete="name" required>
-                        </label>
-                        <label class="field">
-                            <span class="sr-only">Adresse email</span>
-                            <input type="email" name="email" placeholder="Adresse email" autocomplete="email" required>
-                        </label>
-                        <label class="field">
-                            <span class="sr-only">Organisation / Collectivité</span>
-                            <input type="text" name="organisation" placeholder="Organisation / Collectivité"
-                                autocomplete="organization">
-                        </label>
-                        <label class="field">
-                            <span class="sr-only">Sujet du projet</span>
-                            <input type="text" name="sujet" placeholder="Sujet du projet">
-                        </label>
-                        <label class="field">
-                            <span class="sr-only">Message</span>
-                            <textarea name="message" rows="5" placeholder="Message" required></textarea>
-                        </label>
-                        <button class="btn" type="submit">Envoyer la demande</button>
-                    </form>
+                    <a class="link-arrow contact__map"
+                        href="https://www.google.com/maps/search/?api=1&amp;query=Badalabougou%2C%20Bamako%2C%20Mali"
+                        target="_blank" rel="noopener">Plan d'accès au bureau <span aria-hidden="true">→</span></a>
                 </div>
+
+                <form class="form" action="https://formspree.io/f/xanyqgod" method="POST">
+                    <h3>Écrivez-nous</h3>
+                    <label class="field">
+                        <span class="sr-only">Nom complet</span>
+                        <input type="text" name="name" placeholder="Nom complet" autocomplete="name" required>
+                    </label>
+                    <label class="field">
+                        <span class="sr-only">Adresse email</span>
+                        <input type="email" name="email" placeholder="Adresse email" autocomplete="email" required>
+                    </label>
+                    <label class="field">
+                        <span class="sr-only">Organisation / Collectivité</span>
+                        <input type="text" name="organisation" placeholder="Organisation / Collectivité"
+                            autocomplete="organization">
+                    </label>
+                    <label class="field">
+                        <span class="sr-only">Sujet du projet</span>
+                        <input type="text" name="sujet" placeholder="Sujet du projet">
+                    </label>
+                    <label class="field">
+                        <span class="sr-only">Message</span>
+                        <textarea name="message" rows="5" placeholder="Message" required></textarea>
+                    </label>
+                    <button class="btn" type="submit">Envoyer la demande</button>
+                </form>
             </div>
-
-            <footer class="footer">
-                <div class="container container--narrow footer__inner">
-                    <p>MS2D CONSEIL SARL — Développement Rural &amp; Renforcement de Compétences au Mali.</p>
-                    <p class="footer__copy">© 2026 MS2D Conseil SARL. Tous droits réservés.</p>
-                </div>
-            </footer>
         </section>
     </main>
+
+    <footer class="footer">
+        <div class="footer__inner">
+            <a class="footer__brand" href="#top">
+                <img src="./assets/logo.png" alt="" width="32" height="32">
+                <span>MS2D Conseil SARL</span>
+            </a>
+            <nav class="footer__nav" aria-label="Pied de page">
+                <a href="#a-propos">À propos</a>
+                <a href="#expertises">Expertises</a>
+                <a href="#demarche">Démarche</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <p class="footer__copy">© 2026 MS2D Conseil SARL. Bamako, Mali.</p>
+        </div>
+    </footer>
 
     <script src="./main.js?v=5"></script>
 </body>
