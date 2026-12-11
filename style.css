@@ -13,6 +13,7 @@
     --container: 80rem;      /* max-w-7xl */
     --narrow: 67.5rem;
     --gutter: 2rem;
+    --edge: clamp(1.25rem, 2.5vw, 2.5rem);
     --edge: 2.75rem;         /* marge des sections pleine largeur */
     --header-h: 5.625rem;
     --display: "Inter Tight", "Inter", system-ui, sans-serif;
@@ -198,9 +199,15 @@ html:not(.js) body {
 
 .header__inner {
     display: grid;
-    grid-template-columns: 1fr auto 1fr;
+    grid-template-columns: auto 1fr;
     align-items: center;
     height: var(--header-h);
+}
+
+/* barre pleine largeur : logo à gauche, menu à droite */
+.header .container.header__inner {
+    max-width: none;
+    padding-inline: var(--edge);
 }
 
 .brand {
@@ -236,7 +243,10 @@ html:not(.js) body {
 }
 
 .nav {
-    display: contents;
+    display: flex;
+    align-items: center;
+    gap: 2.5rem;
+    justify-self: end;
 }
 
 .nav__links {
@@ -371,13 +381,11 @@ html:not(.js) body {
 .hero__content {
     position: relative;
     width: 100%;
-    max-width: var(--container);
-    margin-inline: auto;
-    padding: 0 var(--gutter) clamp(3rem, 7vh, 5rem);
+    padding: 0 var(--edge) clamp(2.5rem, 6vh, 4rem);
 }
 
 .hero__inner {
-    max-width: 42rem;
+    max-width: 38rem;
 }
 
 .hero__content .eyebrow {
@@ -395,7 +403,7 @@ html:not(.js) body {
 }
 
 .hero__content h1 {
-    margin-top: 1.25rem;
+    margin-top: 0;
     font-size: clamp(2.5rem, 4.4vw, 4.25rem);
     line-height: 1.04;
     color: #FFFFFF;
