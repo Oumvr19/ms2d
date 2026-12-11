@@ -43,7 +43,7 @@ if ('IntersectionObserver' in window) {
             if (!entry.isIntersecting) return;
             const el = entry.target;
             if (el.dataset.reveal === 'stagger') {
-                el.querySelectorAll(':scope > li').forEach((li, i) => {
+                el.querySelectorAll(':scope > *').forEach((li, i) => {
                     li.style.transitionDelay = `${i * 0.08}s`;
                     li.addEventListener('transitionend', () => { li.style.transitionDelay = ''; }, { once: true });
                 });
