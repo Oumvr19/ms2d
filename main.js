@@ -27,7 +27,7 @@ function runCounter(el) {
     const duration = 1400;
     const start = performance.now();
     const step = (now) => {
-        const t = Math.min((now - start) / duration, 1);
+        const t = Math.min(Math.max((now - start) / duration, 0), 1);
         const eased = 1 - Math.pow(1 - t, 3);
         el.textContent = Math.round(from + (target - from) * eased) + suffix;
         if (t < 1) requestAnimationFrame(step);
