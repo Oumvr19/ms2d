@@ -290,17 +290,15 @@ html:not(.js) body {
 /* ---------- Hero (photo plein cadre) ---------- */
 
 .hero {
-    padding: 0.75rem;
+    padding: 0;
 }
 
 .hero__frame {
     position: relative;
     display: flex;
     align-items: flex-end;
-    min-height: 36rem;
-    height: calc(100svh - 1.5rem);
-    max-height: 60rem;
-    border-radius: var(--radius);
+    min-height: 38rem;
+    height: 100svh;
     overflow: hidden;
     background: #2A2A2A;
     color: #FFFFFF;
@@ -316,7 +314,7 @@ html:not(.js) body {
     width: 100%;
     height: 100%;
     object-fit: cover;
-    object-position: center 35%;
+    object-position: center 40%;
 }
 
 /* voile neutre pour la lisibilité du texte */
@@ -325,8 +323,9 @@ html:not(.js) body {
     position: absolute;
     inset: 0;
     background:
-        linear-gradient(to bottom, rgba(0, 0, 0, 0.5) 0%, rgba(0, 0, 0, 0) 22%),
-        linear-gradient(to top, rgba(0, 0, 0, 0.78) 0%, rgba(0, 0, 0, 0.45) 40%, rgba(0, 0, 0, 0.08) 75%);
+        linear-gradient(to bottom, rgba(0, 0, 0, 0.5) 0%, rgba(0, 0, 0, 0) 20%),
+        linear-gradient(to right, rgba(0, 0, 0, 0.6) 0%, rgba(0, 0, 0, 0.3) 40%, rgba(0, 0, 0, 0) 65%),
+        linear-gradient(to top, rgba(0, 0, 0, 0.55) 0%, rgba(0, 0, 0, 0) 45%);
 }
 
 /* Barre transparente au-dessus du hero */
@@ -374,23 +373,38 @@ html:not(.js) body {
     width: 100%;
     max-width: calc(var(--container) - 2 * var(--gutter));
     margin-inline: auto;
-    padding: 0 var(--gutter) 4rem;
+    padding: 0 var(--gutter) clamp(3rem, 7vh, 5rem);
+}
+
+.hero__inner {
+    max-width: 46rem;
 }
 
 .hero__content .eyebrow {
-    color: rgba(255, 255, 255, 0.8);
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    color: rgba(255, 255, 255, 0.85);
+}
+
+.hero__content .eyebrow::before {
+    content: "";
+    width: 2rem;
+    height: 1px;
+    background: currentColor;
 }
 
 .hero__content h1 {
     margin-top: 1.25rem;
-    max-width: 50rem;
+    font-size: clamp(2.5rem, 4.4vw, 4.25rem);
+    line-height: 1.04;
     color: #FFFFFF;
 }
 
 .hero__lead {
     margin-top: 1.5rem;
-    max-width: 36rem;
-    font-size: 1.125rem;
+    max-width: 32rem;
+    font-size: 1.0625rem;
     line-height: 1.5;
     color: rgba(255, 255, 255, 0.86);
 }
@@ -400,7 +414,7 @@ html:not(.js) body {
     flex-wrap: wrap;
     align-items: center;
     gap: 1rem 1.75rem;
-    margin-top: 2.25rem;
+    margin-top: 2rem;
 }
 
 .hero__actions .link-arrow {
@@ -977,8 +991,7 @@ html:not(.js) body {
     .brand__tag { display: none; }
     .brand__name { font-size: 1.125rem; }
 
-    .hero { padding: 0.5rem; }
-    .hero__frame { min-height: 34rem; height: calc(100svh - 1rem); }
+    .hero__frame { min-height: 34rem; height: 100svh; }
     .js .header.is-over-hero .header__inner { margin-top: 0.5rem; }
     .hero__media img { object-position: 30% center; }
     .hero__content { padding-bottom: 2.5rem; }
