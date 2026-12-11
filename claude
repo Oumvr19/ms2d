@@ -1,0 +1,26 @@
+# DESIGN SYSTEM — ESTHÉTIQUE VITRINE ÉDITORIALE NÉO-SUISSE
+
+Tu dois concevoir ce site vitrine en appliquant strictement les règles visuelles et ergonomiques suivantes :
+
+## 1. CONTRAINTES NÉGATIVES (INTERDICTIONS ABSOLUES)
+- INTERDICTION d'utiliser du glassmorphism (`backdrop-blur`, cartes translucides).
+- INTERDICTION d'ajouter des pastilles/badges colorés autour des avis clients ou des tags (ex. pas de pill bleu/orange derrière "5/5 Google").
+- INTERDICTION d'utiliser des dégradés décoratifs sur les fonds ou les boutons.
+- INTERDICTION d'utiliser `rounded-full` sur les boutons principaux.
+- INTERDICTION de mettre un lien "Accueil" ou un sélecteur de langue dans la barre de navigation.
+- INTERDICTION d'utiliser des textes de boutons génériques comme "En savoir plus" ou "Découvrir".
+
+## 2. SYSTÈME VISUEL & TYPOGRAPHIE
+- **Palette :** Fond principal `#FFFFFF` ou `#F9F9F9`, texte principal `#0E0E0E`, texte secondaire `#5A5A5A`, bordures fines `1px solid #E5E5E5`. Aucune couleur d'accent vive en dehors des photographies.
+- **Typographie :** Une seule police sans-serif géométrique/néo-grotesque (`Inter` ou `Geist`). Titres H1 serrés (`letter-spacing: -0.03em`, `line-height: 1.05`).
+- **Rayons d'angle :** `6px` à `8px` maximum pour les boutons et cartes (rendu sobre et haut de gamme).
+- **Grille :** Conteneur large (`max-w-7xl`), alignement vertical strict sur une grille à 12 colonnes, espace négatif généreux (`py-24` à `py-32` entre sections).
+
+## 3. STRUCTURE DU HEADER & DU HERO
+- **Navbar :** Logo minimaliste à gauche, maximum 4 liens textuels simples au centre/droite, 1 seul bouton CTA solide (`#0E0E0E`, texte `#FFFFFF`, `rounded-[6px]`) à l'extrême droite.
+- **Hero (choisir la variante adaptée au secteur) :**
+  - *Option A (Service / Produit physique premium) :* Haut de page blanc très aéré. Grille 2 colonnes : titre H1 ultra-court (max 7 mots) à gauche ; preuve sociale minimaliste en texte brut (`★★★★★ 5/5 · [Chiffre clé]`), sous-titre de 2 lignes et bouton d'action concret à droite. Visuel studio détouré ou plein cadre en dessous.
+  - *Option B (Expérience / Tourisme / Lieu) :* Photo plein écran immersif montrant le bénéfice client final (jamais l'arrière-boutique), voile sombre subtil en bas, bloc titre + sous-titre + CTA ancré en bas à gauche.
+
+## 4. RÈGLE DE PRODUCTION
+Commence par générer la page complète en **noir et blanc pur** (wireframe haute fidélité avec placeholders neutres) pour valider l'équilibre des masses, la hiérarchie typographique et le responsive mobile avant d'intégrer les visuels finaux.s
