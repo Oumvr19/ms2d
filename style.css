@@ -449,64 +449,59 @@ html:not(.js) body {
 }
 
 .about__inner {
-    padding-block: 6rem 6.5rem;
-}
-
-.about__intro {
     display: grid;
-    grid-template-columns: 1fr 2fr;
-    gap: 2rem;
-    align-items: start;
+    grid-template-columns: 5fr 6fr;
+    gap: clamp(3rem, 6vw, 6rem);
+    align-items: stretch;
+    padding-block: 6.5rem;
 }
 
-.about__intro .label {
-    padding-top: 0.5rem;
+.about__content {
+    display: flex;
+    flex-direction: column;
 }
 
 .about__title {
-    max-width: 44rem;
+    margin-top: 1.5rem;
+    font-size: clamp(2rem, 3vw, 2.75rem);
+    line-height: 1.08;
+    text-wrap: balance;
 }
 
-.about__grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 4rem;
-    align-items: center;
-    margin-top: 4rem;
+.about__lead {
+    margin-top: 1.5rem;
+    max-width: 30rem;
+    font-size: 1.0625rem;
+    line-height: 1.6;
+    color: var(--ink-2);
+}
+
+.about__media {
+    margin: 0;
+    min-height: 30rem;
 }
 
 .about__media img {
     width: 100%;
-    aspect-ratio: 4 / 3;
+    height: 100%;
     object-fit: cover;
     border-radius: var(--radius);
     background: #D9D9D9;
 }
 
-.about__lead {
-    font-family: var(--display);
-    font-size: clamp(1.25rem, 1.6vw, 1.5rem);
-    font-weight: 500;
-    letter-spacing: -0.015em;
-    line-height: 1.38;
-}
-
-.about__sub {
-    margin-top: 1.5rem;
-    font-size: 1rem;
-    line-height: 1.6;
-    color: var(--ink-2);
-}
-
 .stats {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    margin: 4.5rem 0 0;
+    margin: auto 0 0;
+    padding-top: 3rem;
+}
+
+.stats > .stat {
     border-top: 1px solid var(--ink);
 }
 
 .stat {
-    padding: 2rem 2rem 0;
+    padding: 1.5rem 1.25rem 0;
     border-left: 1px solid var(--rule);
 }
 
@@ -517,7 +512,7 @@ html:not(.js) body {
 
 .stat dt {
     font-family: var(--display);
-    font-size: clamp(2.75rem, 4.4vw, 4rem);
+    font-size: clamp(2.25rem, 3.2vw, 3rem);
     font-weight: 700;
     letter-spacing: -0.03em;
     line-height: 1;
@@ -932,8 +927,9 @@ html:not(.js) body {
     :root { --edge: 2rem; }
 
 
-    .about__intro { grid-template-columns: 1fr; gap: 1.25rem; }
-    .about__grid { grid-template-columns: 1fr; gap: 2.5rem; margin-top: 3rem; }
+    .about__inner { grid-template-columns: 1fr; gap: 3rem; }
+    .about__media { min-height: 0; }
+    .about__media img { aspect-ratio: 4 / 3; height: auto; }
 
     .domains { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .domains li:nth-child(-n+3) { border-bottom: 0; }
@@ -992,7 +988,7 @@ html:not(.js) body {
         --header-h: 4.25rem;
     }
 
-    .about__inner { padding-block: 4rem 4.5rem; }
+    .about__inner { padding-block: 4rem; }
     .stat { padding: 1.5rem 0.75rem 0; }
     .stat dt { font-size: 2.25rem; }
     .stat dd { font-size: 0.8125rem; }

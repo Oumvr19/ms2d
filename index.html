@@ -13,7 +13,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@500;600;700;800&display=swap" rel="stylesheet">
 
-    <link rel="stylesheet" href="./style.css?v=13">
+    <link rel="stylesheet" href="./style.css?v=14">
     <script>document.documentElement.classList.add('js');</script>
 </head>
 
@@ -71,43 +71,35 @@
         <!-- 01 / Qui sommes-nous -->
         <section class="about" id="a-propos">
             <div class="container about__inner">
-                <div class="about__intro">
+                <div class="about__content">
                     <p class="label">01 / Qui sommes-nous</p>
                     <h2 class="about__title" data-reveal>Un engagement historique pour le développement rural au Mali.</h2>
+                    <p class="about__lead" data-reveal>Créé en 2016 à Bamako par deux experts, MS2D Conseil accompagne les
+                        collectivités, les services de l'État et les bailleurs, de la formulation des projets jusqu'à
+                        l'évaluation des ouvrages.</p>
+
+                    <dl class="stats" data-reveal="stagger">
+                        <div class="stat">
+                            <dt data-count="2016" data-from="1990">2016</dt>
+                            <dd>Création à Bamako</dd>
+                        </div>
+                        <div class="stat">
+                            <dt data-count="17" data-suffix="+">17+</dt>
+                            <dd>Ans d'expertise</dd>
+                        </div>
+                        <div class="stat">
+                            <dt data-count="100" data-suffix="+">100+</dt>
+                            <dd>Projets au Mali</dd>
+                        </div>
+                    </dl>
                 </div>
 
-                <div class="about__grid">
-                    <figure class="about__media" data-reveal="img">
-                        <img src="./assets/img/equipe-terrain-1150.jpg"
-                            srcset="./assets/img/equipe-terrain-700.jpg 700w, ./assets/img/equipe-terrain-1150.jpg 1150w"
-                            sizes="(min-width: 1024px) 620px, 100vw" width="1150" height="599" loading="lazy"
-                            alt="Ingénieurs MS2D et responsables locaux étudiant un plan d'aménagement sur le terrain">
-                    </figure>
-
-                    <div class="about__text" data-reveal>
-                        <p class="about__lead">Créé en 2016 à Bamako par deux experts cumulant plus de 17 ans
-                            d'expérience, MS2D Conseil SARL intervient sur la formulation, la maîtrise d'œuvre et
-                            l'évaluation de projets structurants au Mali.</p>
-                        <p class="about__sub">Nous transformons les défis des territoires ruraux en opportunités
-                            durables en accompagnant les collectivités locales, les services techniques de l'État et les
-                            partenaires au développement dans la réalisation d'infrastructures résilientes.</p>
-                    </div>
-                </div>
-
-                <dl class="stats" data-reveal="stagger">
-                    <div class="stat">
-                        <dt data-count="2016" data-from="1990">2016</dt>
-                        <dd>Année de création, à Bamako</dd>
-                    </div>
-                    <div class="stat">
-                        <dt data-count="17" data-suffix="+">17+</dt>
-                        <dd>Ans d'expertise cumulée</dd>
-                    </div>
-                    <div class="stat">
-                        <dt data-count="100" data-suffix="+">100+</dt>
-                        <dd>Projets réalisés au Mali</dd>
-                    </div>
-                </dl>
+                <figure class="about__media" data-reveal="img">
+                    <img src="./assets/img/equipe-terrain-1150.jpg"
+                        srcset="./assets/img/equipe-terrain-700.jpg 700w, ./assets/img/equipe-terrain-1150.jpg 1150w"
+                        sizes="(min-width: 1024px) 700px, 100vw" width="1150" height="599" loading="lazy"
+                        alt="Ingénieurs MS2D et responsables locaux étudiant un plan d'aménagement sur le terrain">
+                </figure>
             </div>
         </section>
 
