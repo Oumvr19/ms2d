@@ -105,7 +105,7 @@ h1,
 h2 {
     font-family: var(--display);
     font-weight: 800;
-    letter-spacing: -0.035em;
+    letter-spacing: -0.028em;
 }
 
 h1 {
@@ -420,7 +420,7 @@ textarea:focus-visible {
     font-family: var(--display);
     font-size: clamp(4.5rem, 9.6vw, 8.75rem);
     font-weight: 700;
-    letter-spacing: -0.05em;
+    letter-spacing: -0.035em;
     line-height: 0.86;
     margin-left: -0.04em;
 }
