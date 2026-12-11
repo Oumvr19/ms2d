@@ -92,7 +92,7 @@ a {
 }
 
 h1 {
-    font-size: clamp(2.75rem, 5.4vw, 4.75rem);
+    font-size: clamp(2.5rem, 4.6vw, 4.25rem);
     font-weight: 700;
     letter-spacing: -0.03em;
     line-height: 1.05;
@@ -471,7 +471,7 @@ textarea:focus-visible {
 
 .domains h3 {
     margin-top: 1.75rem;
-    font-size: 1.5rem;
+    font-size: clamp(1.25rem, 1.7vw, 1.4375rem);
     font-weight: 700;
     letter-spacing: -0.03em;
     line-height: 1.2;
