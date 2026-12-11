@@ -371,13 +371,13 @@ html:not(.js) body {
 .hero__content {
     position: relative;
     width: 100%;
-    max-width: calc(var(--container) - 2 * var(--gutter));
+    max-width: var(--container);
     margin-inline: auto;
     padding: 0 var(--gutter) clamp(3rem, 7vh, 5rem);
 }
 
 .hero__inner {
-    max-width: 46rem;
+    max-width: 42rem;
 }
 
 .hero__content .eyebrow {
