@@ -604,8 +604,8 @@ html:not(.js) body {
 }
 
 .domains {
-    width: calc(100% - 2 * var(--edge) + 0.25rem);
-    max-width: 85rem;
+    width: calc(100% - 2 * var(--gutter));
+    max-width: calc(var(--container) - 2 * var(--gutter));
     margin-inline: auto;
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
