@@ -2,15 +2,14 @@
 
 Site web vitrine pour **MS2D Conseil**, un bureau d'études malien spécialisé dans le développement rural et le renforcement de compétences.
 
-![Aperçu](assets/hero-modern.png)
+![Aperçu](assets/img/hero-hydraulique-1000.jpg)
 
 ## 🚀 Technologies
 
-*   **HTML5** & **CSS3**
-*   **Bootstrap 5** (Framework CSS)
-*   **Vite** (Build tool)
-*   **JavaScript** (ES6+)
+*   **HTML5** & **CSS3** (sans framework, police Inter)
+*   **JavaScript** (menu mobile)
 *   **Formspree** (Gestion du formulaire de contact)
+*   **GitHub Pages** (publication depuis la branche `main`)
 
 ## 🛠️ Installation & Démarrage
 
@@ -47,7 +46,7 @@ Les fichiers générés se trouveront dans le dossier `dist/`. Vous pouvez hébe
 
 *   **Design Responsive** : S'adapte parfaitement aux mobiles, tablettes et ordinateurs.
 *   **Formulaire de Contact** : Fonctionnel et relié à Formspree.
-*   **Animations** : Effets d'apparition au défilement (Scroll Reveal).
+*   **Design éditorial néo-suisse** : palette monochrome, grille 12 colonnes, rayon 6px.
 *   **Performance** : Chargement rapide et assets optimisés.
 
 ## 📞 Contact
@@ -58,4 +57,4 @@ Les fichiers générés se trouveront dans le dossier `dist/`. Vous pouvez hébe
 *   📱 +223 79 33 45 15
 
 ---
-© 2024 MS2D Conseil SARL. Tous droits réservés.
+© 2026 MS2D Conseil SARL. Tous droits réservés.

@@ -1,34 +1,17 @@
-console.log('MS2D Conseil Website - Bootstrap Version Loaded');
+// MS2D Conseil — menu mobile
+const toggle = document.querySelector('.menu-toggle');
+const nav = document.getElementById('nav');
 
-// Navbar Scroll Effect (Optional with Bootstrap fixed-top, but adds shadow)
-const navbar = document.querySelector('.navbar');
-
-window.addEventListener('scroll', () => {
-    if (window.scrollY > 50) {
-        navbar.classList.add('shadow');
-    } else {
-        navbar.classList.remove('shadow');
-    }
+toggle.addEventListener('click', () => {
+    const open = nav.classList.toggle('is-open');
+    toggle.setAttribute('aria-expanded', String(open));
+    toggle.textContent = open ? 'Fermer' : 'Menu';
 });
 
-// Intersection Observer for Fade-in Animations
-const observerOptions = {
-    root: null,
-    rootMargin: '0px',
-    threshold: 0.1
-};
-
-const observer = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-        if (entry.isIntersecting) {
-            entry.target.classList.add('visible');
-        }
+nav.querySelectorAll('a').forEach((link) => {
+    link.addEventListener('click', () => {
+        nav.classList.remove('is-open');
+        toggle.setAttribute('aria-expanded', 'false');
+        toggle.textContent = 'Menu';
     });
-}, observerOptions);
-
-// Observe all fade-in elements
-document.querySelectorAll('.fade-in').forEach(el => {
-    observer.observe(el);
 });
-
-// Smooth scroll is handled by CSS scroll-behavior: smooth
