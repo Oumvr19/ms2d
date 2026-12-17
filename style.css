@@ -2291,3 +2291,7 @@ html:not(.js) body {
     .page-head__media img { aspect-ratio: 4 / 3; }
     .page-head__stats div { grid-template-columns: 5.5rem 1fr; gap: 1rem; padding: 1.25rem 0; }
 }
+
+/* Domaines : un seul filet entre l'en-tête et la grille */
+.page-head:has(+ #domaines) { border-bottom: 0; }
+#domaines:has(.domains--detail) { padding-top: 0; }
