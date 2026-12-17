@@ -1083,9 +1083,10 @@ html:not(.js) body {
     margin-top: 1.25rem;
 }
 
-.domains--detail ul li {
+.domains.domains--detail ul li {
     padding: 0.5rem 0;
     border: 0;
+    background: none;
     border-top: 1px solid var(--rule);
     font-size: 0.9375rem;
     line-height: 1.5;
@@ -1108,7 +1109,7 @@ html:not(.js) body {
 }
 
 @media (hover: hover) {
-    .domains--detail > li:hover ul li {
+    .domains.domains--detail > li:hover ul li {
         color: #BDBDBD;
         border-top-color: rgba(255, 255, 255, 0.18);
     }
