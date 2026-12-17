@@ -50,7 +50,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@500;600;700;800&display=swap" rel="stylesheet">
     <link rel="preconnect" href="https://images.pexels.com">
 
-    <link rel="stylesheet" href="./style.css?v=20">
+    <link rel="stylesheet" href="./style.css?v=21">
     <script>document.documentElement.classList.add('js');</script>
 </head>
 
@@ -179,12 +179,14 @@
                 </div>
 
                 <div class="pillars__grid">
-                    <div class="pillars__col" data-reveal>
+                    <div class="pillars__col pillars__mission" data-reveal>
+                        <div class="pillars__mission-head">
                         <h3>Notre mission</h3>
                         <p class="pillars__intro">Accompagner les collectivités territoriales, les organisations
                             professionnelles et les acteurs locaux dans la conception, la mise en œuvre et la
                             pérennisation de solutions durables pour :</p>
-                        <ul class="ticks">
+                        </div>
+                        <ul class="ticks ticks--mission">
                             <li>améliorer la gouvernance et la planification territoriales ;</li>
                             <li>valoriser les infrastructures et les investissements existants ;</li>
                             <li>développer les chaînes de valeur et les économies locales ;</li>
@@ -196,9 +198,9 @@
                         </ul>
                     </div>
 
-                    <div class="pillars__col" data-reveal>
-                        <h3>Nos valeurs</h3>
-                        <dl class="values">
+                    <div class="pillars__col pillars__values">
+                        <h3 data-reveal>Nos valeurs</h3>
+                        <dl class="values" data-reveal="stagger">
                             <div>
                                 <dt>Durabilité</dt>
                                 <dd>Des solutions aux impacts durables sur les plans économique, social, institutionnel
@@ -604,7 +606,10 @@
 
                 <div class="team__grid" data-reveal="stagger">
                     <article class="person">
-                        <span class="person__mono" aria-hidden="true">SD</span>
+                        <div class="person__top">
+                            <span class="person__mono" aria-hidden="true">SD</span>
+                            <p class="person__years"><strong>25+</strong> ans d'expérience</p>
+                        </div>
                         <h3>Samihatou DIALLO DICKO</h3>
                         <p class="person__role">Gérante, consultante principale</p>
                         <p>Ingénieure en génie civil et spécialiste en gestion de projets, avec plus de 25 années
@@ -612,7 +617,10 @@
                             marchés, suivi-évaluation, contrôle qualité et renforcement des capacités.</p>
                     </article>
                     <article class="person">
-                        <span class="person__mono" aria-hidden="true">MD</span>
+                        <div class="person__top">
+                            <span class="person__mono" aria-hidden="true">MD</span>
+                            <p class="person__years"><strong>30+</strong> ans d'expérience</p>
+                        </div>
                         <h3>Mohamed Lamine DICKO</h3>
                         <p class="person__role">Expert senior en génie rural et développement territorial</p>
                         <p>Spécialiste du développement rural, de l'hydraulique, des aménagements hydroagricoles, des
