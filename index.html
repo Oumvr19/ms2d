@@ -50,16 +50,15 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@500;600;700;800&display=swap" rel="stylesheet">
     <link rel="preconnect" href="https://images.pexels.com">
 
-    <link rel="stylesheet" href="./style.css?v=22">
+    <link rel="stylesheet" href="./style.css?v=23">
     <script>document.documentElement.classList.add('js');</script>
 </head>
 
 <body>
 
-    <!-- Header -->
     <header class="header">
         <div class="container header__inner">
-            <a class="brand" href="#top" aria-label="MS2D-Conseils, retour en haut">
+            <a class="brand" href="./" aria-label="MS2D-Conseils, accueil">
                 <img src="./assets/logo.png" alt="" width="40" height="40">
                 <span class="brand__text">
                     <span class="brand__name">MS2D-Conseils</span>
@@ -69,12 +68,12 @@
 
             <nav class="nav" id="nav" aria-label="Navigation principale">
                 <div class="nav__links">
-                    <a href="#a-propos">À propos</a>
-                    <a href="#domaines">Domaines</a>
-                    <a href="#approche">Approche</a>
-                    <a href="#equipe">Équipe</a>
+                    <a href="./a-propos.html">À propos</a>
+                    <a href="./domaines.html">Domaines</a>
+                    <a href="./approche.html">Approche</a>
+                    <a href="./equipe.html">Équipe</a>
                 </div>
-                <a class="btn" href="#contact">Nous contacter</a>
+                <a class="btn" href="./#contact">Nous contacter</a>
             </nav>
 
             <button class="menu-toggle" type="button" aria-controls="nav" aria-expanded="false">Menu</button>
@@ -103,7 +102,7 @@
                         <p class="hero__lead" data-reveal>Conseil et ingénierie territoriale pour les collectivités et leurs partenaires, avec plus de 55 ans d'expérience cumulée sur le terrain.</p>
                         <div class="hero__actions" data-reveal>
                             <a class="btn btn--lg btn--light" href="#contact">Parler de votre projet</a>
-                            <a class="link-arrow" href="#domaines">Nos domaines d'intervention <span aria-hidden="true">→</span></a>
+                            <a class="link-arrow" href="./domaines.html">Nos domaines d'intervention <span aria-hidden="true">→</span></a>
                         </div>
                     </div>
                 </div>
@@ -116,15 +115,10 @@
                 <div class="about__content">
                     <p class="label">01 / Qui sommes-nous</p>
                     <h2 class="about__title" data-reveal>Faire des infrastructures un levier de développement local.</h2>
-                    <p class="about__lead" data-reveal>MS2D-Conseils SARL est un cabinet de conseil et d'ingénierie basé
-                        à Bamako. Il mobilise des professionnels expérimentés pour accompagner les collectivités
-                        territoriales, les organisations professionnelles, les institutions publiques, les projets et
-                        programmes de développement, les partenaires techniques et financiers, ainsi que les acteurs de
-                        l'économie sociale et solidaire.</p>
-                    <p class="about__lead" data-reveal>Nous intervenons à l'interface de la gouvernance territoriale,
-                        des infrastructures, du développement économique local et de l'inclusion sociale, pour renforcer
-                        la résilience, l'attractivité et la performance durable des territoires.</p>
-
+                    <p class="about__lead" data-reveal>Cabinet de conseil et d'ingénierie basé à Bamako, MS2D-Conseils
+                        accompagne les collectivités, les organisations professionnelles et leurs partenaires pour que
+                        les ouvrages existants créent de la valeur, de l'emploi et des revenus.</p>
+                    <p class="about__more" data-reveal><a class="link-arrow more" href="./a-propos.html">Vision, mission et valeurs <span aria-hidden="true">→</span></a></p>
                     <dl class="stats" data-reveal="stagger">
                         <div class="stat">
                             <dt data-count="25" data-suffix="+">25+</dt>
@@ -165,115 +159,51 @@
             </div>
         </section>
 
-        <!-- 02 / Vision, mission, valeurs -->
-        <section class="section section--alt pillars" id="vision">
+        <!-- 02 / Domaines -->
+        <section class="section" id="domaines">
             <div class="container">
                 <div class="split-head" data-reveal>
                     <div>
-                        <p class="label label--strong">02 / Vision, mission, valeurs</p>
-                        <h2>Des territoires résilients, inclusifs et dynamiques.</h2>
+                        <p class="label label--strong">02 / Domaines d'intervention</p>
+                        <h2>Cinq domaines, une approche intégrée.</h2>
                     </div>
-                    <p class="split-head__intro">Notre vision : contribuer à l'émergence de territoires capables de
-                        valoriser durablement leurs infrastructures, leurs ressources locales et leur capital humain,
-                        au service d'un développement équilibré et durable.</p>
-                </div>
-
-                <div class="pillars__grid">
-                    <div class="pillars__col pillars__mission" data-reveal>
-                        <div class="pillars__mission-head">
-                        <h3>Notre mission</h3>
-                        <p class="pillars__intro">Accompagner les collectivités territoriales, les organisations
-                            professionnelles et les acteurs locaux dans la conception, la mise en œuvre et la
-                            pérennisation de solutions durables pour :</p>
-                        </div>
-                        <ul class="ticks ticks--mission">
-                            <li>améliorer la gouvernance et la planification territoriales ;</li>
-                            <li>valoriser les infrastructures et les investissements existants ;</li>
-                            <li>développer les chaînes de valeur et les économies locales ;</li>
-                            <li>renforcer l'économie sociale et solidaire ;</li>
-                            <li>mobiliser les ressources, les partenariats et les investissements ;</li>
-                            <li>favoriser la création d'emplois et d'opportunités économiques durables ;</li>
-                            <li>renforcer la résilience des communautés face aux défis économiques, sociaux et
-                                environnementaux.</li>
-                        </ul>
-                    </div>
-
-                    <div class="pillars__col pillars__values">
-                        <h3 data-reveal>Nos valeurs</h3>
-                        <dl class="values" data-reveal="stagger">
-                            <div>
-                                <dt>Durabilité</dt>
-                                <dd>Des solutions aux impacts durables sur les plans économique, social, institutionnel
-                                    et environnemental.</dd>
-                            </div>
-                            <div>
-                                <dt>Création de valeur territoriale</dt>
-                                <dd>Valoriser les ressources et les infrastructures existantes pour créer des
-                                    opportunités de développement, d'emploi et de prospérité.</dd>
-                            </div>
-                            <div>
-                                <dt>Participation et inclusion</dt>
-                                <dd>Impliquer les collectivités, les communautés, les jeunes, les femmes et les acteurs
-                                    économiques dans les décisions et leur mise en œuvre.</dd>
-                            </div>
-                            <div>
-                                <dt>Innovation utile</dt>
-                                <dd>Des approches pratiques, adaptées aux réalités des territoires et aux enjeux du
-                                    développement local.</dd>
-                            </div>
-                            <div>
-                                <dt>Intégrité et responsabilité</dt>
-                                <dd>Rigueur, transparence et respect des engagements pris envers nos partenaires.</dd>
-                            </div>
-                        </dl>
-                    </div>
+                    <p class="split-head__intro">Infrastructures, gouvernance, économie locale et économie sociale et
+                        solidaire, traitées ensemble.</p>
                 </div>
             </div>
-        </section>
-
-        <!-- 03 / Théorie du changement -->
-        <section class="section change" id="changement">
-            <div class="container">
-                <div class="split-head" data-reveal>
-                    <div>
-                        <p class="label label--strong">03 / Théorie du changement</p>
-                        <h2>Des ouvrages existants aux emplois et aux revenus.</h2>
-                    </div>
-                    <p class="split-head__intro">De nombreuses infrastructures financées par les collectivités et les
-                        partenaires existent déjà, mais restent sous-utilisées. En renforçant la gouvernance locale, les
-                        capacités des acteurs et la gestion durable, elles deviennent des leviers de développement
-                        économique, d'emploi et d'économie sociale et solidaire.</p>
-                </div>
-
-                <ol class="chain" data-reveal="stagger">
+            <div class="domains-wrap">
+                <ol class="domains domains--home" data-reveal="stagger">
                     <li>
-                        <span class="chain__num">01</span>
-                        <h3>Infrastructures existantes</h3>
-                        <p>Eau, marchés, périmètres irrigués, équipements collectifs, pistes.</p>
+                        <span class="domains__num">01</span>
+                        <h3>Développement territorial durable</h3>
+                        <p>Diagnostic participatif, planification et gouvernance territoriale.</p>
                     </li>
                     <li>
-                        <span class="chain__num">02</span>
-                        <h3>Diagnostic et planification participative</h3>
+                        <span class="domains__num">02</span>
+                        <h3>Valorisation durable des infrastructures</h3>
+                        <p>Gestion durable et exploitation économique des ouvrages existants.</p>
                     </li>
                     <li>
-                        <span class="chain__num">03</span>
-                        <h3>Gouvernance et capacités locales renforcées</h3>
+                        <span class="domains__num">03</span>
+                        <h3>Chaînes de valeur et entrepreneuriat local</h3>
+                        <p>Filières porteuses, PME et organisations professionnelles.</p>
                     </li>
                     <li>
-                        <span class="chain__num">04</span>
-                        <h3>Valorisation économique des infrastructures</h3>
+                        <span class="domains__num">04</span>
+                        <h3>Économie sociale et solidaire</h3>
+                        <p>Coopératives, entreprises sociales et modèles économiques durables.</p>
                     </li>
                     <li>
-                        <span class="chain__num">05</span>
-                        <h3>Chaînes de valeur et ESS développées</h3>
+                        <span class="domains__num">05</span>
+                        <h3>Assistance technique et ingénierie de projets</h3>
+                        <p>Gestion de projets, passation des marchés, suivi-évaluation et audit.</p>
                     </li>
-                    <li>
-                        <span class="chain__num">06</span>
-                        <h3>Emplois et revenus générés</h3>
-                    </li>
-                    <li class="chain__goal">
-                        <span class="chain__num">07</span>
-                        <h3>Amélioration durable des conditions de vie</h3>
+                    <li class="domains__link">
+                        <a href="./domaines.html">
+                            <span class="domains__num">Détail</span>
+                            <h3>Toutes nos prestations et secteurs d'application</h3>
+                            <span class="domains__arrow" aria-hidden="true">→</span>
+                        </a>
                     </li>
                 </ol>
             </div>
@@ -291,313 +221,48 @@
             </figcaption>
         </figure>
 
-        <!-- 04 / Domaines d'intervention -->
-        <section class="section" id="domaines">
-            <div class="container">
-                <div class="split-head" data-reveal>
-                    <div>
-                        <p class="label label--strong">04 / Domaines d'intervention</p>
-                        <h2>Cinq domaines, une approche intégrée.</h2>
-                    </div>
-                    <p class="split-head__intro">Infrastructures, gouvernance territoriale, économie locale, chaînes de
-                        valeur et économie sociale et solidaire, traitées ensemble plutôt que séparément.</p>
-                </div>
-            </div>
-
-            <div class="container">
-                <figure class="wide-media" data-reveal="img">
-                    <img src="./assets/img/marche-1600.jpg"
-                        srcset="./assets/img/marche-800.jpg 800w, ./assets/img/marche-1600.jpg 1600w"
-                        sizes="(max-width: 1280px) 100vw, 1200px" width="1600" height="900" loading="lazy"
-                        alt="Marché couvert avec piliers en béton et toiture métallique, où des commerçantes vendent légumes et céréales">
-                    <figcaption>Équipements marchands : un marché couvert bien géré fait vivre toute une économie locale.</figcaption>
-                </figure>
-            </div>
-
-            <div class="domains-wrap">
-                <ol class="domains domains--detail" data-reveal="stagger">
-                    <li>
-                        <span class="domains__num">01</span>
-                        <h3>Développement territorial durable</h3>
-                        <ul>
-                            <li>Diagnostic territorial participatif</li>
-                            <li>Planification stratégique et opérationnelle</li>
-                            <li>Développement économique local</li>
-                            <li>Gouvernance territoriale</li>
-                            <li>Intercommunalité et coopération territoriale</li>
-                            <li>Mobilisation des ressources locales</li>
-                        </ul>
-                    </li>
-                    <li>
-                        <span class="domains__num">02</span>
-                        <h3>Valorisation durable des infrastructures</h3>
-                        <ul>
-                            <li>Diagnostic des infrastructures existantes</li>
-                            <li>Stratégies de valorisation</li>
-                            <li>Mécanismes de gestion durable</li>
-                            <li>Exploitation économique des infrastructures</li>
-                            <li>Pérennisation des investissements publics</li>
-                        </ul>
-                    </li>
-                    <li>
-                        <span class="domains__num">03</span>
-                        <h3>Chaînes de valeur et entrepreneuriat local</h3>
-                        <ul>
-                            <li>Analyse et renforcement des chaînes de valeur</li>
-                            <li>Développement des filières porteuses</li>
-                            <li>Appui aux PME et organisations professionnelles</li>
-                            <li>Promotion de l'entrepreneuriat local</li>
-                            <li>Emplois et activités génératrices de revenus durables</li>
-                        </ul>
-                    </li>
-                    <li>
-                        <span class="domains__num">04</span>
-                        <h3>Économie sociale et solidaire</h3>
-                        <ul>
-                            <li>Structuration d'initiatives collectives</li>
-                            <li>Accompagnement des coopératives et organisations professionnelles</li>
-                            <li>Développement d'entreprises sociales</li>
-                            <li>Renforcement des mécanismes de gouvernance</li>
-                            <li>Modèles économiques durables</li>
-                        </ul>
-                    </li>
-                    <li>
-                        <span class="domains__num">05</span>
-                        <h3>Assistance technique et ingénierie de projets</h3>
-                        <ul>
-                            <li>Élaboration et gestion de projets</li>
-                            <li>Passation et gestion des marchés</li>
-                            <li>Suivi-évaluation et contrôle qualité</li>
-                            <li>Appui à la mobilisation de financements</li>
-                            <li>Assistance à maîtrise d'ouvrage</li>
-                            <li>Audit technique et organisationnel</li>
-                        </ul>
-                    </li>
-                    <li class="domains__sectors">
-                        <span class="domains__num">Secteurs d'application</span>
-                        <h3>Là où nous valorisons les ouvrages</h3>
-                        <ul>
-                            <li>Eau potable</li>
-                            <li>Assainissement</li>
-                            <li>Aménagements hydroagricoles</li>
-                            <li>Équipements marchands</li>
-                            <li>Infrastructures rurales</li>
-                            <li>Infrastructures socio-éducatives</li>
-                            <li>Gestion durable des ressources naturelles</li>
-                        </ul>
-                    </li>
-                </ol>
-            </div>
-        </section>
-
-        <!-- 05 / Capacités et résultats -->
-        <section class="section section--alt results" id="resultats">
-            <div class="container results__inner">
-                <div class="results__capacity" data-reveal>
-                    <p class="label label--strong">05 / Renforcement des capacités</p>
-                    <h2>Apprendre en faisant, pour que les actions durent.</h2>
-                    <p class="results__text">Dans toutes nos interventions, nous renforçons les capacités des acteurs
-                        locaux pour favoriser l'appropriation et la pérennité des actions : formations-actions, coaching
-                        de proximité, échanges d'expériences et, lorsque c'est pertinent, chantiers-écoles.</p>
-                    <ul class="ticks">
-                        <li>Ingénierie de formation</li>
-                        <li>Développement des compétences</li>
-                        <li>Coaching institutionnel</li>
-                        <li>Formation continue des cadres, techniciens et élus</li>
-                        <li>Capitalisation des expériences et diffusion des bonnes pratiques</li>
-                    </ul>
-                    <figure class="results__media" data-reveal="img">
-                        <img src="./assets/img/formation-1600.jpg"
-                            srcset="./assets/img/formation-800.jpg 800w, ./assets/img/formation-1600.jpg 1600w"
-                            sizes="(max-width: 1024px) 100vw, 40vw" width="1600" height="900" loading="lazy"
-                            alt="Atelier de formation : une formatrice devant un tableau papier, face à des élus et des techniciens assis autour de tables en U">
-                    </figure>
-                </div>
-
-                <div class="results__list">
-                    <p class="label label--strong">Résultats recherchés pour les territoires</p>
-                    <ol class="outcomes" data-reveal="stagger">
-                        <li>
-                            <span>01</span>
-                            <div>
-                                <h3>Gouvernance territoriale améliorée</h3>
-                                <p>Participation accrue des collectivités, des communautés et des organisations locales.</p>
-                            </div>
-                        </li>
-                        <li>
-                            <span>02</span>
-                            <div>
-                                <h3>Gestion durable renforcée</h3>
-                                <p>Des mécanismes durables d'exploitation et d'entretien des ouvrages.</p>
-                            </div>
-                        </li>
-                        <li>
-                            <span>03</span>
-                            <div>
-                                <h3>Infrastructures plus performantes</h3>
-                                <p>Un meilleur taux d'utilisation des infrastructures existantes.</p>
-                            </div>
-                        </li>
-                        <li>
-                            <span>04</span>
-                            <div>
-                                <h3>Chaînes de valeur développées</h3>
-                                <p>Des activités économiques locales créées ou consolidées.</p>
-                            </div>
-                        </li>
-                        <li>
-                            <span>05</span>
-                            <div>
-                                <h3>Emplois et revenus générés</h3>
-                                <p>Des opportunités économiques au profit des jeunes et des femmes.</p>
-                            </div>
-                        </li>
-                    </ol>
-                </div>
-            </div>
-        </section>
-
-        <!-- 06 / Approche -->
+        <!-- 03 / Approche -->
         <section class="method" id="approche">
             <div class="container">
                 <div class="split-head" data-reveal>
                     <div>
-                        <p class="label label--strong">06 / Notre approche</p>
+                        <p class="label label--strong">03 / Notre approche</p>
                         <h2>Quatre phases, du diagnostic à la pérennisation.</h2>
                     </div>
-                    <p class="split-head__intro">Chaque phase nourrit une démarche d'amélioration continue : suivi des
-                        résultats, capitalisation des expériences et adaptation aux réalités du terrain.</p>
+                    <p class="split-head__intro">Avec, à chaque étape, le renforcement des capacités des acteurs locaux.</p>
                 </div>
                 <ol class="method__steps" data-reveal="stagger">
                     <li>
                         <span class="method__num">01</span>
                         <h3>Diagnostic</h3>
                         <p class="method__aim">Comprendre le territoire et les enjeux.</p>
-                        <ul>
-                            <li>Analyse territoriale</li>
-                            <li>Cartographie des acteurs</li>
-                            <li>Évaluation des infrastructures</li>
-                            <li>Opportunités économiques</li>
-                        </ul>
                     </li>
                     <li>
                         <span class="method__num">02</span>
                         <h3>Planification stratégique</h3>
                         <p class="method__aim">Construire une stratégie réaliste et partagée.</p>
-                        <ul>
-                            <li>Vision partagée</li>
-                            <li>Priorisation des actions</li>
-                            <li>Modèles économiques</li>
-                            <li>Montage des partenariats</li>
-                        </ul>
                     </li>
                     <li>
                         <span class="method__num">03</span>
                         <h3>Mise en œuvre</h3>
                         <p class="method__aim">Transformer la stratégie en actions.</p>
-                        <ul>
-                            <li>Assistance technique</li>
-                            <li>Renforcement des capacités</li>
-                            <li>Mobilisation des ressources</li>
-                            <li>Coordination des acteurs</li>
-                        </ul>
                     </li>
                     <li>
                         <span class="method__num">04</span>
                         <h3>Pérennisation</h3>
                         <p class="method__aim">Assurer la durabilité et le changement d'échelle.</p>
-                        <ul>
-                            <li>Mécanismes de gouvernance</li>
-                            <li>Dispositifs de suivi-évaluation</li>
-                            <li>Financement durable</li>
-                            <li>Capitalisation et passage à l'échelle</li>
-                        </ul>
                     </li>
                 </ol>
-                <p class="method__loop" data-reveal><strong>Principe transversal : amélioration continue.</strong>
-                    Apprendre, ajuster et renforcer les interventions à chaque étape du cycle.</p>
+                <p class="method__more" data-reveal><a class="link-arrow more" href="./approche.html">Voir la démarche complète <span aria-hidden="true">→</span></a></p>
             </div>
         </section>
 
-        <!-- 07 / Atouts et expériences -->
-        <section class="section assets" id="atouts">
-            <div class="container">
-                <div class="split-head" data-reveal>
-                    <div>
-                        <p class="label label--strong">07 / Nos atouts</p>
-                        <h2>Une expérience de terrain au service des territoires sahéliens.</h2>
-                    </div>
-                    <p class="split-head__intro">Les infrastructures sont souvent l'un des premiers investissements des
-                        territoires, mais leur potentiel économique et social reste fréquemment sous-exploité. Nous
-                        aidons les collectivités et les organisations locales à en faire des moteurs de développement.</p>
-                </div>
-
-                <ul class="assets__grid" data-reveal="stagger">
-                    <li>Une équipe dirigeante forte de plus de 25 ans d'expérience en développement territorial,
-                        infrastructures, gouvernance locale et assistance technique.</li>
-                    <li>Une expertise construite au sein de nombreux programmes financés par des partenaires techniques
-                        et financiers nationaux et internationaux.</li>
-                    <li>Une approche intégrée : infrastructures, gouvernance, économie locale, chaînes de valeur et
-                        économie sociale et solidaire.</li>
-                    <li>Une connaissance approfondie des collectivités, des organisations professionnelles et des
-                        réalités des territoires sahéliens.</li>
-                    <li>La capacité de mobiliser des expertises complémentaires, du diagnostic jusqu'à la pérennisation.
-                    </li>
-                    <li>Une vision orientée impact : valeur territoriale, emploi et conditions de vie des populations.
-                    </li>
-                </ul>
-
-                <div class="xp">
-                    <div class="xp__head" data-reveal>
-                        <h3>Expériences clés mobilisables</h3>
-                        <p>Ces expériences sont issues des parcours professionnels des dirigeants et des experts
-                            mobilisés par MS2D-Conseils. Les références détaillées figurent dans leurs curriculum vitae,
-                            disponibles sur demande.</p>
-                    </div>
-                    <dl class="xp__list" data-reveal="stagger">
-                        <div>
-                            <dt>Gouvernance territoriale, décentralisation et assistance technique</dt>
-                            <dd>Appui à des collectivités, institutions publiques et programmes de développement :
-                                gouvernance locale, planification, maîtrise d'ouvrage, passation des marchés et
-                                renforcement institutionnel, dans des programmes financés notamment par la DANIDA, la
-                                GIZ, la Banque mondiale, l'Union européenne et la KfW.</dd>
-                        </div>
-                        <div>
-                            <dt>Développement rural et valorisation des infrastructures</dt>
-                            <dd>Conception, réalisation, suivi, contrôle qualité et valorisation d'infrastructures
-                                hydrauliques, hydroagricoles, rurales et socio-économiques.</dd>
-                        </div>
-                        <div>
-                            <dt>Chaînes de valeur, agriculture et développement économique local</dt>
-                            <dd>Structuration des filières agricoles, renforcement des organisations professionnelles et
-                                initiatives génératrices de revenus.</dd>
-                        </div>
-                        <div>
-                            <dt>Gestion de projets, passation des marchés et maîtrise d'ouvrage</dt>
-                            <dd>Gestion de projets et assistance technique auprès de programmes financés par des
-                                partenaires nationaux et internationaux.</dd>
-                        </div>
-                        <div>
-                            <dt>Audit technique, suivi-évaluation et contrôle qualité</dt>
-                            <dd>Missions d'audit, d'évaluation et d'appréciation de la performance des investissements
-                                publics et des programmes de développement.</dd>
-                        </div>
-                        <div>
-                            <dt>Renforcement des capacités et ingénierie de la formation</dt>
-                            <dd>Formation-action, coaching et accompagnement de collectivités, d'organisations
-                                professionnelles, d'entreprises et de techniciens.</dd>
-                        </div>
-                    </dl>
-                </div>
-            </div>
-        </section>
-
-        <!-- 08 / Équipe dirigeante -->
+        <!-- 04 / Équipe dirigeante -->
         <section class="section section--alt team" id="equipe">
             <div class="container">
                 <div class="split-head" data-reveal>
                     <div>
-                        <p class="label label--strong">08 / Équipe dirigeante</p>
+                        <p class="label label--strong">04 / Équipe dirigeante</p>
                         <h2>Deux parcours complémentaires.</h2>
                     </div>
                     <p class="split-head__intro">Génie civil et génie rural, gestion de projets et développement
@@ -612,9 +277,6 @@
                         </div>
                         <h3>Samihatou DIALLO DICKO</h3>
                         <p class="person__role">Gérante, consultante principale</p>
-                        <p>Ingénieure en génie civil et spécialiste en gestion de projets, avec plus de 25 années
-                            d'expérience en développement territorial, gouvernance des infrastructures, passation des
-                            marchés, suivi-évaluation, contrôle qualité et renforcement des capacités.</p>
                     </article>
                     <article class="person">
                         <div class="person__top">
@@ -623,51 +285,17 @@
                         </div>
                         <h3>Mohamed Lamine DICKO</h3>
                         <p class="person__role">Expert senior en génie rural et développement territorial</p>
-                        <p>Spécialiste du développement rural, de l'hydraulique, des aménagements hydroagricoles, des
-                            chaînes de valeur agricoles et de la gestion durable des ressources naturelles, avec plus de
-                            30 années d'expérience en Afrique de l'Ouest et dans l'océan Indien.</p>
                     </article>
                 </div>
+                <p class="team__more" data-reveal><a class="link-arrow more" href="./equipe.html">Parcours et expériences clés <span aria-hidden="true">→</span></a></p>
             </div>
         </section>
 
-        <!-- Engagement -->
-        <section class="closing">
-            <div class="container closing__inner">
-                <div class="closing__content">
-                    <p class="label label--strong">Ce que MS2D apporte aux territoires</p>
-                    <h2 data-reveal>Ensemble pour des infrastructures et des territoires créateurs de valeur durable.</h2>
-                    <p class="closing__text" data-reveal>Les défis du développement demandent des approches qui relient
-                        infrastructures, gouvernance, économie locale et inclusion sociale. Nous accompagnons les
-                        gouvernements, les collectivités territoriales, les partenaires techniques et financiers, les
-                        organisations de développement, les communautés et les acteurs économiques, de la conception à
-                        la pérennisation.</p>
-                    <ul class="ticks ticks--cols" data-reveal>
-                        <li>Une gouvernance territoriale renforcée</li>
-                        <li>Des infrastructures valorisées et mieux exploitées</li>
-                        <li>Des chaînes de valeur plus performantes</li>
-                        <li>Une économie sociale et solidaire structurée</li>
-                        <li>Des emplois et revenus locaux durables</li>
-                        <li>Des mécanismes durables de financement et d'entretien</li>
-                        <li>Une meilleure résilience des territoires et des communautés</li>
-                    </ul>
-                </div>
-                <figure class="closing__media" data-reveal="img">
-                    <img src="https://images.pexels.com/photos/17676148/pexels-photo-17676148.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1000"
-                        srcset="https://images.pexels.com/photos/17676148/pexels-photo-17676148.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600 600w,
-                                https://images.pexels.com/photos/17676148/pexels-photo-17676148.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1000 1000w"
-                        sizes="(min-width: 1024px) 520px, 100vw" width="1000" height="1333" loading="lazy"
-                        alt="Vue du ciel de pirogues chargées de sable sur le fleuve Niger, à Bamako">
-                    <figcaption>Le fleuve Niger à Bamako.</figcaption>
-                </figure>
-            </div>
-        </section>
-
-        <!-- 09 / Contact -->
+        <!-- 05 / Contact -->
         <section class="section section--alt contact" id="contact">
             <div class="container contact__inner">
                 <div class="contact__info">
-                    <p class="label label--strong">09 / Contact</p>
+                    <p class="label label--strong">05 / Contact</p>
                     <h2 class="contact__title" data-reveal>Parlons de votre territoire et de vos projets.</h2>
 
                     <dl class="coords">
@@ -725,16 +353,16 @@
 
     <footer class="footer">
         <div class="footer__inner">
-            <a class="footer__brand" href="#top">
+            <a class="footer__brand" href="./">
                 <img src="./assets/logo.png" alt="" width="32" height="32">
                 <span>MS2D-Conseils SARL</span>
             </a>
             <nav class="footer__nav" aria-label="Pied de page">
-                <a href="#a-propos">À propos</a>
-                <a href="#domaines">Domaines</a>
-                <a href="#approche">Approche</a>
-                <a href="#equipe">Équipe</a>
-                <a href="#contact">Contact</a>
+                <a href="./a-propos.html">À propos</a>
+                <a href="./domaines.html">Domaines</a>
+                <a href="./approche.html">Approche</a>
+                <a href="./equipe.html">Équipe</a>
+                <a href="./#contact">Contact</a>
             </nav>
             <p class="footer__copy">© 2026 MS2D-Conseils SARL · Bamako, Mali · RCCM MA.BKO.2016.B.6564</p>
         </div>
