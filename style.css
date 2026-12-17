@@ -2141,3 +2141,8 @@ html:not(.js) body {
     .cta { padding-block: 4.5rem; }
     .domains--home .domains__link a { padding: 2.25rem var(--gutter); }
 }
+
+/* v24 : la bande photo suit directement la grille des domaines ; filet entre l'appel à l'action et le pied de page */
+#domaines:has(.domains--home) { padding-bottom: 0; }
+#domaines:has(.domains--home) .domains-wrap { border-bottom: 0; }
+.cta { border-bottom: 1px solid rgba(255, 255, 255, 0.14); }
