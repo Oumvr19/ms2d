@@ -21,7 +21,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="./style.css?v=24">
+    <link rel="stylesheet" href="./style.css?v=25">
     <script>document.documentElement.classList.add('js');</script>
 </head>
 
@@ -52,11 +52,25 @@
     </header>
 
     <main id="top">
-        <section class="page-head">
+        <section class="page-head page-head--media">
             <div class="container page-head__inner">
-                <p class="label"><a href="./">Accueil</a> / À propos</p>
-                <h1 data-reveal>Faire des infrastructures un levier de développement local.</h1>
-                <p class="page-head__intro" data-reveal>MS2D-Conseils SARL est un cabinet de conseil et d'ingénierie basé à Bamako. Nous travaillons à l'interface de la gouvernance territoriale, des infrastructures, de l'économie locale et de l'inclusion sociale.</p>
+                <div class="page-head__text">
+                    <p class="label"><a href="./">Accueil</a> / À propos</p>
+                    <h1 data-reveal>Faire des infrastructures un levier de développement local.</h1>
+                    <p class="page-head__intro" data-reveal>MS2D-Conseils SARL est un cabinet de conseil et d'ingénierie basé à Bamako. Nous travaillons à l'interface de la gouvernance territoriale, des infrastructures, de l'économie locale et de l'inclusion sociale.</p>
+                    <nav class="page-head__toc" aria-label="Sur cette page" data-reveal>
+                        <a href="#vision"><span>01</span>Vision, mission et valeurs</a>
+                        <a href="#atouts"><span>02</span>Nos atouts</a>
+                        <a href="#impact"><span>03</span>Ce que nous apportons</a>
+                    </nav>
+                </div>
+                <figure class="page-head__media" data-reveal="img">
+                    <img src="https://images.pexels.com/photos/30801781/pexels-photo-30801781.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1100"
+                        srcset="https://images.pexels.com/photos/30801781/pexels-photo-30801781.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=700 700w, https://images.pexels.com/photos/30801781/pexels-photo-30801781.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1100 1100w"
+                        sizes="(min-width: 1024px) 40vw, 100vw" width="1100" height="1650" fetchpriority="high"
+                        style="object-position: center 55%"
+                        alt="Parcelles maraîchères irriguées en saison sèche, avec quelques cultivateurs au loin">
+                </figure>
             </div>
         </section>
 
@@ -157,7 +171,7 @@
         </section>
 
         <!-- Engagement -->
-        <section class="closing">
+        <section class="closing" id="impact">
             <div class="container closing__inner">
                 <div class="closing__content">
                     <p class="label label--strong">03 / Ce que MS2D apporte aux territoires</p>

@@ -21,7 +21,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="./style.css?v=24">
+    <link rel="stylesheet" href="./style.css?v=25">
     <script>document.documentElement.classList.add('js');</script>
 </head>
 
@@ -52,25 +52,29 @@
     </header>
 
     <main id="top">
-        <section class="page-head">
+        <section class="page-head page-head--media">
             <div class="container page-head__inner">
-                <p class="label"><a href="./">Accueil</a> / Domaines d'intervention</p>
-                <h1 data-reveal>Cinq domaines, une approche intégrée.</h1>
-                <p class="page-head__intro" data-reveal>Infrastructures, gouvernance territoriale, économie locale, chaînes de valeur et économie sociale et solidaire, traitées ensemble plutôt que séparément.</p>
+                <div class="page-head__text">
+                    <p class="label"><a href="./">Accueil</a> / Domaines d'intervention</p>
+                    <h1 data-reveal>Cinq domaines, une approche intégrée.</h1>
+                    <p class="page-head__intro" data-reveal>Infrastructures, gouvernance territoriale, économie locale, chaînes de valeur et économie sociale et solidaire, traitées ensemble plutôt que séparément.</p>
+                    <nav class="page-head__toc" aria-label="Sur cette page" data-reveal>
+                        <a href="#domaines"><span>01</span>Les cinq domaines et nos prestations</a>
+                        <a href="#secteurs"><span>02</span>Secteurs d'application</a>
+                    </nav>
+                </div>
+                <figure class="page-head__media" data-reveal="img">
+                    <img src="./assets/img/marche-1600.jpg"
+                        srcset="./assets/img/marche-800.jpg 800w, ./assets/img/marche-1600.jpg 1600w"
+                        sizes="(min-width: 1024px) 40vw, 100vw" width="1600" height="900" fetchpriority="high"
+                        style="object-position: 45% center"
+                        alt="Marché couvert avec piliers en béton et toiture métallique, où des commerçantes vendent légumes et céréales">
+                </figure>
             </div>
         </section>
 
         <!-- 04 / Domaines d'intervention -->
         <section class="section section--flush" id="domaines">
-            <div class="container">
-                <figure class="wide-media" data-reveal="img">
-                    <img src="./assets/img/marche-1600.jpg"
-                        srcset="./assets/img/marche-800.jpg 800w, ./assets/img/marche-1600.jpg 1600w"
-                        sizes="(max-width: 1280px) 100vw, 1200px" width="1600" height="900" loading="lazy"
-                        alt="Marché couvert avec piliers en béton et toiture métallique, où des commerçantes vendent légumes et céréales">
-                    <figcaption>Équipements marchands : un marché couvert bien géré fait vivre toute une économie locale.</figcaption>
-                </figure>
-            </div>
 
             <div class="domains-wrap">
                 <ol class="domains domains--detail" data-reveal="stagger">
@@ -131,7 +135,7 @@
                             <li>Audit technique et organisationnel</li>
                         </ul>
                     </li>
-                    <li class="domains__sectors">
+                    <li class="domains__sectors" id="secteurs">
                         <span class="domains__num">Secteurs d'application</span>
                         <h3>Là où nous valorisons les ouvrages</h3>
                         <ul>

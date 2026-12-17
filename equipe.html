@@ -21,7 +21,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="./style.css?v=24">
+    <link rel="stylesheet" href="./style.css?v=25">
     <script>document.documentElement.classList.add('js');</script>
 </head>
 
@@ -52,11 +52,22 @@
     </header>
 
     <main id="top">
-        <section class="page-head">
+        <section class="page-head page-head--dark">
             <div class="container page-head__inner">
-                <p class="label"><a href="./">Accueil</a> / Équipe</p>
-                <h1 data-reveal>Deux parcours complémentaires.</h1>
-                <p class="page-head__intro" data-reveal>Génie civil et génie rural, gestion de projets et développement territorial : plus de cinquante-cinq années d'expérience cumulée sur le terrain.</p>
+                <div class="page-head__text">
+                    <p class="label"><a href="./">Accueil</a> / Équipe</p>
+                    <h1 data-reveal>Deux parcours complémentaires.</h1>
+                    <p class="page-head__intro" data-reveal>Génie civil et génie rural, gestion de projets et développement territorial : plus de cinquante-cinq années d'expérience cumulée sur le terrain.</p>
+                    <nav class="page-head__toc" aria-label="Sur cette page" data-reveal>
+                        <a href="#equipe"><span>01</span>Les dirigeants</a>
+                        <a href="#experiences"><span>02</span>Expériences clés</a>
+                    </nav>
+                </div>
+                <dl class="page-head__stats" data-reveal="stagger">
+                    <div><dt>25+</dt><dd>ans d'expérience de la gérante</dd></div>
+                    <div><dt>30+</dt><dd>ans d'expérience de l'expert senior</dd></div>
+                    <div><dt>55+</dt><dd>ans d'expérience cumulée</dd></div>
+                </dl>
             </div>
         </section>
 
